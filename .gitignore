@@ -67,3 +67,7 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Secrets - never upload real passwords or API keys
+secrets.h
+**/secrets.h
